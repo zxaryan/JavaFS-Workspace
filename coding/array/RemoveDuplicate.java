@@ -5,9 +5,9 @@ public class RemoveDuplicate {
         int i = 0;
         for (int j = 1; j < nums.length; j++) {
             if (nums[j] != nums[i]) {
-                 i++;
+                i++;
                 nums[i] = nums[j];
-                
+
             }
 
         }
