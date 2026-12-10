@@ -183,18 +183,4 @@ when to use each one.
 -   **Fast and Slow Pointers:** middle of linked list, cycle detection.
 -   **Monotonic Stack:** next greater element and related problems.
 
-## Suggested order
 
-1.  Complete Arrays questions 1--10 before moving to harder array
-    problems.
-2.  Complete Strings questions 1--15.
-3.  Learn the Stream API fundamentals, then solve the 25 Stream
-    questions.
-4.  Practise HashMap/HashSet problems; revisit overlapping array and
-    string problems using hashing.
-5.  Complete LinkedList and Stack/Queue.
-6.  Revisit medium/hard questions and practise explaining optimised
-    solutions aloud.
-
-**Goal:** Be able to solve the core questions independently, not merely
-recognise or memorise their solutions.
